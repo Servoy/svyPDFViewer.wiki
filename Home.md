@@ -1,4 +1,6 @@
-Welcome to **svyPDFViewer**! This wiki provides comprehensive documentation for using the **svyPDFViewer** web-component, which makes viewing PDF documents in Servoy's NGClient easy and intuitive.
+Welcome to **svyPDFViewer**! 
+
+This wiki provides comprehensive documentation for using the **svyPDFViewer** web-component, which makes viewing PDF documents in Servoy's NGClient easy and intuitive.
 
 # Getting Started
 
