@@ -9,13 +9,16 @@ It's easy to get started. Simply import the [web package](https://github.com/Ser
 If you like to see a sample, install the example solution, [**svyPDFViewerExample.servoy**] (https://github.com/Servoy/svyPDFViewer/releases/download/v1.0.0/svyPDFViewerExample.servoy)
 
 **Example Usage**
-```
-// load document using absolute URL
-elements.pdfViewer.loadDocument('http://www.cbu.edu.zm/downloads/pdf-sample.pdf');
 
-// load document using URL which is relative to the web application's root context
-// i.e. http://my-host:8080/myApplication/reports/test.pdf (this would be in production server)
-// i.e. http://localhost:8080/reports/test.pdf (this would be in developer) 
+Load document using **absolute** URL
+```
+elements.pdfViewer.loadDocument('http://www.cbu.edu.zm/downloads/pdf-sample.pdf');
+```
+
+Load document using URL which is **relative** to the web application's root context. For example:
+- http://my-host:8080/myApplication/reports/test.pdf - this would be in production server)
+- http://localhost:8080/reports/test.pdf - this would be in developer
+```
 elements.pdfViewer.loadDocument('reports/test.pdf'); 
 ```
 
