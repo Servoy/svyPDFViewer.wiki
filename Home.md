@@ -24,6 +24,7 @@ Return Type | Method | Description
 ----------- | ------ | -----------
 void|[**loadDocument**](#loaddocument)|(Re)Loads the document in the viewer
 
+
 ## Method Details
 
 ### loadDocument
