@@ -14,7 +14,9 @@ If you like to see a sample, install the example solution, [**svyPDFViewerExampl
 elements.pdfViewer.loadDocument('http://www.cbu.edu.zm/downloads/pdf-sample.pdf');
 
 // load document using URL which is relative to the web application's root context
-elements.pdfViewer.loadDocument('reports/test.pdf'); // i.e http://my-host:8080/myApplication/reports/test.pdf
+// i.e. http://my-host:8080/myApplication/reports/test.pdf (this would be in production server)
+// i.e. http://localhost:8080/reports/test.pdf (this would be in developer) 
+elements.pdfViewer.loadDocument('reports/test.pdf'); 
 ```
 
 # API Documentation
