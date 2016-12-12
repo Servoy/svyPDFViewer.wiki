@@ -4,15 +4,15 @@ This wiki provides comprehensive documentation for using the **svyPDFViewer** we
 
 # Getting Started
 
-It's easy to get started. Simply import the [web package](https://github.com/Servoy/svyPDFViewer/releases/download/v1.0.0/pdfviewer.zip) via Servoy's Web Package Manager.
+It's easy to get started. Simply import the [web package](https://github.com/Servoy/svyPDFViewer/releases/download/v1.1.0/pdfviewer.zip) via Servoy's Web Package Manager.
 
-If you like to see a sample, install the example solution, [**svyPDFViewerExample.servoy**] (https://github.com/Servoy/svyPDFViewer/releases/download/v1.0.0/svyPDFViewerExample.servoy)
+If you like to see a sample, install the example solution, [**svyPDFViewerExample.servoy**] (https://github.com/Servoy/svyPDFViewer/releases/download/v1.1.0/svyPDFViewerExample.servoy)
 
 ## Example Usage
 
 Load document using **absolute** URL
 ```
-elements.pdfViewer.loadDocument('http://www.cbu.edu.zm/downloads/pdf-sample.pdf');
+elements.pdfViewer.documentURL = 'http://www.cbu.edu.zm/downloads/pdf-sample.pdf';
 ```
 
 
@@ -20,25 +20,42 @@ Load document using URL which is **relative** to the web application's root cont
 - http://my-host:8080/myApplication/reports/test.pdf - this would be in production server)
 - http://localhost:8080/reports/test.pdf - this would be in developer
 ```
-elements.pdfViewer.loadDocument('reports/test.pdf'); 
+elements.pdfViewer.documentURL = 'reports/test.pdf'; 
 ```
 
 # API Documentation
 
+## Property Summary
+Type | Name| Description
+----------- | ------ | -----------
+String|[**documentURL**](#documenturl)|The URL of the PDF document
+String|[**noCache**](#nocache)|Indicates if caching should be disabled
+
 ## Method Summary
 Return Type | Method | Description
 ----------- | ------ | -----------
-void|[**loadDocument**](#loaddocument)|(Re)Loads the document in the viewer
+void|[**reload**](#reload)|ReLoads the document in the viewer.
+void|[**~~loadDocument~~**](#loaddocument)|(Re)Loads the document in the viewer. Deprecated. Use [documentURL](#documenturl) instead
 
 
 ## Method Details
 
-### loadDocument
+### reload
 ---
-Loads the specified document in the viewer. The URL can be absolute or relative. When using a relative URL, it will be resolved to the web application context
+Reloads the document. Use in combination with [noCache](#noCache). Call this method when document has changed on the server. 
 
-**Params** 
+### ~~loadDocument~~
+---
+Deprecated. Use [documentURL](#documenturl) instead
+	
+## Property Details
 
-| Type | Name | Summary | Required
-| ---- | ---- | ------- | --------
-[String](https://wiki.servoy.com/display/DOCS/String) | **url** | The URL of the document | Required	
+### documentURL
+---
+**Type** String
+The URL of the PDF document. Can be absolute or relative.
+
+### noCache
+---
+**Type** Boolean
+Indicates if caching should be disabled. Set to true when PDF might change on the server.
